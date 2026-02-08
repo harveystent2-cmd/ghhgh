@@ -1,0 +1,21 @@
+{
+    "schemaVersion": 1,
+    "id": "krystal",
+    "version": "${version}",
+    "name": "KrystalClient",
+    "description": "A Minecraft utility client",
+    "authors": ["Krystal Team"],
+    "license": "MIT",
+    "icon": "assets/krystal/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": ["com.krystal.client.KrystalClient"]
+    },
+    "mixins": ["krystal.mixins.json"],
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": "~1.21.4",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}

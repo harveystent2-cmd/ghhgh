@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "com.krystal.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "MouseMixin",
+    "TitleScreenMixin",
+    "GameRendererMixin",
+    "ParticleMixin",
+    "SoundMixin",
+    "HeldItemRendererMixin",
+    "AttackMixin",
+    "InGameOverlayMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
